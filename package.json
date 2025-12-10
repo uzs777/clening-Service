@@ -1,0 +1,23 @@
+{
+  "name": "startad_cleningservice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uzs777/clening-Service.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/uzs777/clening-Service/issues"
+  },
+  "homepage": "https://github.com/uzs777/clening-Service#readme",
+  "description": "",
+  "dependencies": {
+    "mongoose": "^9.0.1"
+  }
+}
